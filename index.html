@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional REST API Integration - Real-time data fetching and display using vanilla JavaScript">
+    <title>REST API Client | Live Data Integration Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="container">
+        
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="header__title">🚀 REST API Client</h1>
+            <p class="header__description">
+                A modern web application showcasing real-time data fetching and dynamic rendering.
+                Built with vanilla JavaScript, demonstrating professional API integration patterns.
+            </p>
+        </header>
+
+        <!-- API Overview Section -->
+        <section class="api-overview">
+            <h2 class="api-overview__title">💡 How It Works</h2>
+            <div class="api-overview__grid">
+                <div class="api-overview__card">
+                    <span class="api-overview__icon">🔗</span>
+                    <h3>REST API</h3>
+                    <p>Connects to <strong>JSONPlaceholder</strong>, a free fake REST API for testing and prototyping.</p>
+                </div>
+                <div class="api-overview__card">
+                    <span class="api-overview__icon">📊</span>
+                    <h3>Data Fetching</h3>
+                    <p>Uses JavaScript's <strong>Fetch API</strong> to retrieve user data asynchronously from the <code>/users</code> endpoint.</p>
+                </div>
+                <div class="api-overview__card">
+                    <span class="api-overview__icon">⚡</span>
+                    <h3>Dynamic Rendering</h3>
+                    <p>Processes JSON responses and dynamically generates interactive user cards with real-time updates.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Control Section -->
+        <section class="controls">
+            <button id="fetchBtn" class="btn btn--primary">
+                <span class="btn__icon">📡</span>
+                <span class="btn__text">Fetch Users</span>
+            </button>
+            <button id="clearBtn" class="btn btn--secondary">
+                <span class="btn__icon">🗑️</span>
+                <span class="btn__text">Clear Data</span>
+            </button>
+        </section>
+
+        <!-- Status Message Area -->
+        <div id="statusMessage" class="status-message" role="status" aria-live="polite"></div>
+
+        <!-- Data Display Section -->
+        <main class="content">
+            <div id="dataContainer" class="data-container"></div>
+        </main>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <p class="footer__text">
+                Built with ❤️ using HTML5, CSS3 & Vanilla JavaScript | 
+                <a href="https://jsonplaceholder.typicode.com" target="_blank" rel="noopener noreferrer" class="footer__link">
+                    JSONPlaceholder API
+                </a>
+            </p>
+            <p class="footer__author">Developed by Shruti Yadav</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
